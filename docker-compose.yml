@@ -1,0 +1,20 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: sms
+      POSTGRES_USER: sms
+      POSTGRES_PASSWORD: sms
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+  app:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://sms:sms@db:5432/sms
+      NODE_ENV: production
+    depends_on:
+      - db
+    ports:
+      - "3000:3000"
+volumes:
+  pgdata:
