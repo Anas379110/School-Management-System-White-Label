@@ -17,3 +17,7 @@ Design and development of a multi-client school management platform with White-L
 Next.js, TypeScript, Prisma, PostgreSQL, next-intl, Tailwind CSS, Zod
 
 Details in [TECHSTACK.md](./TECHSTACK.md).
+
+## Run with Docker
+
+`docker compose up --build` starts PostgreSQL and the Next.js app on http://localhost:3000 (`DATABASE_URL` points at the compose database). The image build is tested in CI on every push (see the `docker` workflow).
