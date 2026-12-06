@@ -16,6 +16,8 @@ export function generateStaticParams() {
 
 export const metadata: Metadata = {
   title: "School Management System",
+  description: "White-label school platform with academics, attendance, billing and branding, in English and Arabic.",
+  openGraph: {title: 'School Management System', type: 'website', images: [{url: '/og.png', width: 1200, height: 630}]}, twitter: {card: 'summary_large_image', images: ['/og.png']}, metadataBase: new URL('https://school-management-white-label.vercel.app'),
 };
 
 export default async function LocaleLayout({
